@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1563-stone-game-v) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/3312-sorted-gcd-pair-queries) |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Counting
@@ -402,4 +406,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1357-apply-discount-every-n-orders) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Samikhya1585/leetcodeProblemSolution/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
